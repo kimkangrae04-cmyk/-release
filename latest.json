@@ -1,8 +1,8 @@
 {
-  "version": "1.5.2",
-  "file": "files/PhotoDrop-Setup-1.5.2.exe",
-  "sha256": "1bf0636861d1601dfab943ee6e79ca8da4a106a4384be4ada67d49103935afeb",
-  "size": 203770,
-  "notes": "PhotoDrop 창이 크롬 등 다른 창 뒤에 숨지 않고 항상 맨 앞에 열립니다.",
-  "date": "2026-12-09"
+  "version": "1.5.3",
+  "file": "files/PhotoDrop-Setup-1.5.3.exe",
+  "sha256": "a4e7fb87f95480c78aa6c8f3f8bbe7e9ba966a01ea6cc65de12f68a265944df7",
+  "size": 204240,
+  "notes": "오류가 생기면 원인을 기록합니다 (문서\\PhotoDrop\\오류기록.txt).",
+  "date": "2026-12-10"
 }
