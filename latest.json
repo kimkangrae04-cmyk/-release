@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "file": "files/PhotoDrop-Setup-1.5.0.exe",
-  "sha256": "9e1118cf41dd10d41fab28407a5b18fab45ea870b80e9421ef933024920225da",
-  "size": 201070,
-  "notes": "첫 배포: 사진 알림, 공용 저장소 연결, 거래 관리자 부품 검색(Ctrl+Alt+F), 저장 공간 경고, 자동 업데이트",
+  "version": "1.5.1",
+  "file": "files/PhotoDrop-Setup-1.5.1.exe",
+  "sha256": "211ada45ae2d5fb159cfc5e42aebda0085f0cda76c9cd2f93f2859a90abb987d",
+  "size": 203744,
+  "notes": "아이콘을 누르면 PhotoDrop 메인 창이 열립니다 (연결 상태, 부품 검색, 받은 사진, 사이트 열기). Windows 시작 시에는 창 없이 실행됩니다.",
   "date": "2026-12-09"
 }
