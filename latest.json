@@ -1,8 +1,8 @@
 {
-  "version": "1.5.3",
-  "file": "files/PhotoDrop-Setup-1.5.3.exe",
-  "sha256": "a4e7fb87f95480c78aa6c8f3f8bbe7e9ba966a01ea6cc65de12f68a265944df7",
-  "size": 204240,
-  "notes": "오류가 생기면 원인을 기록합니다 (문서\\PhotoDrop\\오류기록.txt).",
+  "version": "1.5.4",
+  "file": "files/PhotoDrop-Setup-1.5.4.exe",
+  "sha256": "315e799af79d0d25c9c3816c98993d356b21a0e93a4874ad29ca7df4e2252d9b",
+  "size": 204236,
+  "notes": "[연결]을 누르면 프로그램이 꺼지던 문제를 고쳤습니다. 와이파이 수신 중 꺼질 수 있던 문제도 함께 고쳤습니다.",
   "date": "2026-12-10"
 }
