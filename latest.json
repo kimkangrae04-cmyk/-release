@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "file": "files/PhotoDrop-Setup-1.6.0.exe",
-  "sha256": "e19c4b7c2e609f920aec2a4b5dde25cdf3225ddd66888ae35c0929eba9fcc40b",
-  "size": 223790,
-  "notes": "번호판 자동 인식: 사진이 오면 번호판을 읽어 위젯에 표시하고, 라이브러리에서 번호판으로 검색·차량별 보기, 번호판+날짜 폴더로 자동 정리, 사이트 사진에도 번호판을 붙입니다. 인식은 PC 안에서만 합니다.",
+  "version": "1.7.0",
+  "file": "files/PhotoDrop-Setup-1.7.0.exe",
+  "sha256": "f2cb59937e61ecf5f7e23a30bf2e9de6e64521f2f1a181ad692dd25e7bd7e8e1",
+  "size": 12463414,
+  "notes": "번호판 인식 강화: 번호판 위치를 찾는 AI 모델을 넣었습니다. 멀리서 찍었거나 다른 글자가 많은 사진에서도 번호판을 더 잘 찾습니다. (설치 파일 12MB)",
   "date": "2026-12-10"
 }
