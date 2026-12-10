@@ -1,8 +1,8 @@
 {
-  "version": "1.12.0",
-  "file": "files/PhotoDrop-Setup-1.12.0.exe",
-  "sha256": "826ccb00f836ce53093147a4469aff6c8cc79bc616d32f50501b961fedf9e685",
-  "size": 12493346,
-  "notes": "카톡 입력창에 품번을 치면 거래 관리자 매입가를 입력창 위에 표시",
+  "version": "1.13.0",
+  "file": "files/PhotoDrop-Setup-1.13.0.exe",
+  "sha256": "f72674e55846849694d0582053efaac63af536559ef603394b3dd409171dfbef",
+  "size": 12500753,
+  "notes": "카톡 카드에서 '매입 담기'로 거래 관리자에 그 날 매입 추가",
   "date": "2026-12-10"
 }
