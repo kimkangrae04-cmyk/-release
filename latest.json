@@ -1,8 +1,8 @@
 {
-  "version": "1.9.4",
-  "file": "files/PhotoDrop-Setup-1.9.4.exe",
-  "sha256": "7c6b820ab053e136a7dafb081a998436a49a9cf10486702545d87ba280815f1b",
-  "size": 12475816,
+  "version": "1.9.5",
+  "file": "files/PhotoDrop-Setup-1.9.5.exe",
+  "sha256": "c08cc1b5ff863230119190b95ae59ddb4af8a27c5af1b77f3343cb9bcee4c459",
+  "size": 12477430,
   "notes": "영업용 번호판 지역명 읽기 개선.",
   "date": "2026-12-10"
 }
