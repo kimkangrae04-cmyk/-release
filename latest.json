@@ -1,8 +1,8 @@
 {
-  "version": "1.13.0",
-  "file": "files/PhotoDrop-Setup-1.13.0.exe",
-  "sha256": "f72674e55846849694d0582053efaac63af536559ef603394b3dd409171dfbef",
-  "size": 12500753,
-  "notes": "카톡 카드에서 '매입 담기'로 거래 관리자에 그 날 매입 추가",
+  "version": "1.14.0",
+  "file": "files/PhotoDrop-Setup-1.14.0.exe",
+  "sha256": "d0b3e2b62137cd740d10fb0029d955eb96203b0cbe7c1661ac32b273a04acb87",
+  "size": 12502613,
+  "notes": "카톡 입력창에서 뒷자리·부품 이름 일부로 미리보기 검색",
   "date": "2026-12-10"
 }
