@@ -1,8 +1,8 @@
 {
-  "version": "1.10.0",
-  "file": "files/PhotoDrop-Setup-1.10.0.exe",
-  "sha256": "4a89858dc68b1ed739fbea847064fa4cf0b1e67a067ec507a27d5afc2f9adaa2",
-  "size": 12483197,
-  "notes": "명세표 거래처를 거래 관리자 거래처 중에서 가능성 높은 순으로 제안하고, 고르신 거래처로 정리합니다. 한 번 고르면 다음부터는 자동으로 맞춥니다.",
+  "version": "1.10.1",
+  "file": "files/PhotoDrop-Setup-1.10.1.exe",
+  "sha256": "8cdfe060ee20f25e7cf40bdbaeedca251cbdd1aa661b1ea2caa646106160fb4f",
+  "size": 12481945,
+  "notes": "명세표 합계 금액 읽기를 고쳤습니다 (공급가액+세액으로 확인).",
   "date": "2026-12-10"
 }
