@@ -1,8 +1,8 @@
 {
-  "version": "1.10.3",
-  "file": "files/PhotoDrop-Setup-1.10.3.exe",
-  "sha256": "50be9bd5b801e8e77f4d59087b646a545032869700086e3d5d7845f41b6dc8ad",
-  "size": 12486214,
-  "notes": "명세표에 회사가 둘(공급자·공급받는자) 있을 때 우리 회사 칸을 거래처로 착각하던 문제 수정",
+  "version": "1.11.0",
+  "file": "files/PhotoDrop-Setup-1.11.0.exe",
+  "sha256": "54752f269de9c992e591c19ea14522d5ba9363bad4796fb6a2bfa8702a8ba28d",
+  "size": 12487377,
+  "notes": "사진을 화면용(1600px)으로 줄이고 원본은 폴더마다 '원본 사진.zip'에 보관",
   "date": "2026-12-10"
 }
