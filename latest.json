@@ -1,8 +1,8 @@
 {
-  "version": "1.9.2",
-  "file": "files/PhotoDrop-Setup-1.9.2.exe",
-  "sha256": "513e0d908582f66f040288b2f72e0aefd399b78a0d0e7d54356203e85cd7f163",
-  "size": 12476738,
-  "notes": "번호판 인식 진단 기록을 남깁니다.",
+  "version": "1.9.3",
+  "file": "files/PhotoDrop-Setup-1.9.3.exe",
+  "sha256": "caa61990677126d09ff89aac065a448c72625a91d4bbcc6d479d84d5aaa99ab4",
+  "size": 12476671,
+  "notes": "영업용 노란 번호판의 지역명(인천 등)까지 읽습니다.",
   "date": "2026-12-10"
 }
