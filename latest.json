@@ -1,8 +1,8 @@
 {
-  "version": "1.9.1",
-  "file": "files/PhotoDrop-Setup-1.9.1.exe",
-  "sha256": "a190184d9e440dfa16daece70389a00b1a5cfdb9f797007dc86f600f9a6f4f6c",
-  "size": 12476422,
-  "notes": "영업용 노란 번호판(지역명이 위아래 두 줄로 작게 쓰인 번호판) 인식을 보강했습니다.",
+  "version": "1.9.2",
+  "file": "files/PhotoDrop-Setup-1.9.2.exe",
+  "sha256": "513e0d908582f66f040288b2f72e0aefd399b78a0d0e7d54356203e85cd7f163",
+  "size": 12476738,
+  "notes": "번호판 인식 진단 기록을 남깁니다.",
   "date": "2026-12-10"
 }
