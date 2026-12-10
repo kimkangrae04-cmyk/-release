@@ -1,8 +1,8 @@
 {
-  "version": "1.9.5",
-  "file": "files/PhotoDrop-Setup-1.9.5.exe",
-  "sha256": "c08cc1b5ff863230119190b95ae59ddb4af8a27c5af1b77f3343cb9bcee4c459",
-  "size": 12477430,
-  "notes": "영업용 번호판 지역명 읽기 개선.",
+  "version": "1.9.6",
+  "file": "files/PhotoDrop-Setup-1.9.6.exe",
+  "sha256": "50202be7d7d6e3e023083c5eb75aea100f9a3dd9de556c22e22493f440cbefa4",
+  "size": 12479887,
+  "notes": "한 번 고친 번호판(지역명 포함)은 다음 사진에서도 같은 차량으로 모입니다.",
   "date": "2026-12-10"
 }
