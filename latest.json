@@ -1,8 +1,8 @@
 {
-  "version": "1.9.3",
-  "file": "files/PhotoDrop-Setup-1.9.3.exe",
-  "sha256": "caa61990677126d09ff89aac065a448c72625a91d4bbcc6d479d84d5aaa99ab4",
-  "size": 12476671,
-  "notes": "영업용 노란 번호판의 지역명(인천 등)까지 읽습니다.",
+  "version": "1.9.4",
+  "file": "files/PhotoDrop-Setup-1.9.4.exe",
+  "sha256": "7c6b820ab053e136a7dafb081a998436a49a9cf10486702545d87ba280815f1b",
+  "size": 12475816,
+  "notes": "영업용 번호판 지역명 읽기 개선.",
   "date": "2026-12-10"
 }
