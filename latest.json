@@ -1,8 +1,8 @@
 {
-  "version": "1.10.1",
-  "file": "files/PhotoDrop-Setup-1.10.1.exe",
-  "sha256": "8cdfe060ee20f25e7cf40bdbaeedca251cbdd1aa661b1ea2caa646106160fb4f",
-  "size": 12481945,
-  "notes": "명세표 합계 금액 읽기를 고쳤습니다 (공급가액+세액으로 확인).",
+  "version": "1.10.2",
+  "file": "files/PhotoDrop-Setup-1.10.2.exe",
+  "sha256": "909522f9c0329c0f5153b379e32995bcf05de9a39033709450ee34337a9f18eb",
+  "size": 12483874,
+  "notes": "명세표를 '거래처 거래일자'로 표시하고, 같은 날 여러 장은 올린 순서대로 번호를 붙입니다. 금액은 읽지 않습니다.",
   "date": "2026-12-10"
 }
