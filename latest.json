@@ -1,8 +1,8 @@
 {
-  "version": "1.16.0",
-  "file": "files/PhotoDrop-Setup-1.16.0.exe",
-  "sha256": "528caac588a72b1415cd10c2b4619de527caafd007c04e8cb85706767146b333",
-  "size": 12506997,
-  "notes": "명세표 사진에서 반품을 골라 반품리스트.xlsx에 이어 쓰기",
+  "version": "1.17.0",
+  "file": "files/PhotoDrop-Setup-1.17.0.exe",
+  "sha256": "682fcb9a1b8bbfe984ed91af822eb58e6724ed1c76a2a2251e6b6451f2d812f0",
+  "size": 12507050,
+  "notes": "명세표 파일 이름을 거래일자로, 거래일자도 확인·고르기",
   "date": "2026-12-10"
 }
