@@ -1,8 +1,8 @@
 {
-  "version": "1.9.6",
-  "file": "files/PhotoDrop-Setup-1.9.6.exe",
-  "sha256": "50202be7d7d6e3e023083c5eb75aea100f9a3dd9de556c22e22493f440cbefa4",
-  "size": 12479887,
-  "notes": "한 번 고친 번호판(지역명 포함)은 다음 사진에서도 같은 차량으로 모입니다.",
+  "version": "1.10.0",
+  "file": "files/PhotoDrop-Setup-1.10.0.exe",
+  "sha256": "4a89858dc68b1ed739fbea847064fa4cf0b1e67a067ec507a27d5afc2f9adaa2",
+  "size": 12483197,
+  "notes": "명세표 거래처를 거래 관리자 거래처 중에서 가능성 높은 순으로 제안하고, 고르신 거래처로 정리합니다. 한 번 고르면 다음부터는 자동으로 맞춥니다.",
   "date": "2026-12-10"
 }
