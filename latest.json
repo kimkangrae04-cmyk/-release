@@ -1,8 +1,8 @@
 {
-  "version": "1.11.0",
-  "file": "files/PhotoDrop-Setup-1.11.0.exe",
-  "sha256": "54752f269de9c992e591c19ea14522d5ba9363bad4796fb6a2bfa8702a8ba28d",
-  "size": 12487377,
-  "notes": "사진을 화면용(1600px)으로 줄이고 원본은 폴더마다 '원본 사진.zip'에 보관",
+  "version": "1.12.0",
+  "file": "files/PhotoDrop-Setup-1.12.0.exe",
+  "sha256": "826ccb00f836ce53093147a4469aff6c8cc79bc616d32f50501b961fedf9e685",
+  "size": 12493346,
+  "notes": "카톡 입력창에 품번을 치면 거래 관리자 매입가를 입력창 위에 표시",
   "date": "2026-12-10"
 }
