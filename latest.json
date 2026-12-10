@@ -1,8 +1,8 @@
 {
-  "version": "1.15.0",
-  "file": "files/PhotoDrop-Setup-1.15.0.exe",
-  "sha256": "5a25b14aff977df105a2788cb2622ddde56e3b7c90c98f297265643b6f17034b",
-  "size": 12503746,
-  "notes": "매입 담기 창에 제조사·정품 번호 추가, 거래 관리자와 같은 확인 순서, 버튼 잘림 수정",
+  "version": "1.16.0",
+  "file": "files/PhotoDrop-Setup-1.16.0.exe",
+  "sha256": "528caac588a72b1415cd10c2b4619de527caafd007c04e8cb85706767146b333",
+  "size": 12506997,
+  "notes": "명세표 사진에서 반품을 골라 반품리스트.xlsx에 이어 쓰기",
   "date": "2026-12-10"
 }
