@@ -1,8 +1,8 @@
 {
-  "version": "1.20.0",
-  "file": "files/PhotoDrop-Setup-1.20.0.exe",
-  "sha256": "dab936ef50b4f9cfc5c4277463d243635d4f62393ca06f6a2ba3556f1153d2f4",
-  "size": 12513232,
-  "notes": "카톡 입력창에 425처럼 이름 속 숫자만 쳐도 후보",
+  "version": "1.21.0",
+  "file": "files/PhotoDrop-Setup-1.21.0.exe",
+  "sha256": "a4115bb8a4bc67f8313aeb0b476955c4fb94b80dfa746be8ab6d1312fcca4e77",
+  "size": 12512174,
+  "notes": "카톡 후보 휠로 전부 보기, 품번 누르면 정품 번호 복사",
   "date": "2026-12-11"
 }
