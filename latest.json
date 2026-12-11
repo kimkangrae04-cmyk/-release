@@ -1,8 +1,8 @@
 {
-  "version": "1.21.0",
-  "file": "files/PhotoDrop-Setup-1.21.0.exe",
-  "sha256": "a4115bb8a4bc67f8313aeb0b476955c4fb94b80dfa746be8ab6d1312fcca4e77",
-  "size": 12512174,
-  "notes": "카톡 후보 휠로 전부 보기, 품번 누르면 정품 번호 복사",
+  "version": "1.21.1",
+  "file": "files/PhotoDrop-Setup-1.21.1.exe",
+  "sha256": "1da3403211dcb8c59b21be200bf45fd40f5a6d265da5ce95431a8fed65108e01",
+  "size": 12511471,
+  "notes": "카톡 도우미 카드를 닫은 뒤 다시 타이핑하면 다시 나오게",
   "date": "2026-12-11"
 }
