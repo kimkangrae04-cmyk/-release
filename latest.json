@@ -1,8 +1,8 @@
 {
-  "version": "1.22.1",
-  "file": "files/PhotoDrop-Setup-1.22.1.exe",
-  "sha256": "5daaad3e12ad6e99bd2f87416576c29a338218acd3ac6c56204bd9c946c4d8dd",
-  "size": 12513584,
-  "notes": "매입 담기 정품 제조사 기본값 '정품'",
+  "version": "1.23.0",
+  "file": "files/PhotoDrop-Setup-1.23.0.exe",
+  "sha256": "f31f7544952f3e275e115c7090408e68dbf9187e6deda69d57d529b05aa67ed3",
+  "size": 12514719,
+  "notes": "사진 삭제 (원본은 압축 파일에 남음)",
   "date": "2026-12-11"
 }
