@@ -1,8 +1,8 @@
 {
-  "version": "1.21.2",
-  "file": "files/PhotoDrop-Setup-1.21.2.exe",
-  "sha256": "8d0903b84a5477f3b3c20c8e38c06497606dc8e47998e8d2f0a0c9203724c9f4",
-  "size": 12512004,
-  "notes": "거래 관리자에 있는 정품 번호·정품 제조사를 빠짐없이 미리 채우기",
+  "version": "1.21.3",
+  "file": "files/PhotoDrop-Setup-1.21.3.exe",
+  "sha256": "cd3bea1f563a45a48095e5c668c75f373265d1e1b3c07f5d47dc72c02cfa9990",
+  "size": 12510984,
+  "notes": "카톡 입력창을 다 지우면 도우미 카드 닫기",
   "date": "2026-12-11"
 }
