@@ -1,8 +1,8 @@
 {
-  "version": "1.21.4",
-  "file": "files/PhotoDrop-Setup-1.21.4.exe",
-  "sha256": "d862a6bc1528ebce9ba677ecd03b1fcb26d66562b3a8a34b7dd9d08cbd0b2690",
-  "size": 12513989,
-  "notes": "거래처·제조사·번호판 칸에서 한글이 뒤섞이는 문제 수정",
+  "version": "1.22.0",
+  "file": "files/PhotoDrop-Setup-1.22.0.exe",
+  "sha256": "8dcbce1ed93aaf92cc005b2e7bbfe9a51580cd18e6988debef15f6f2926c1934",
+  "size": 12515563,
+  "notes": "새 거래처를 거래 관리자 거래처 목록에 추가",
   "date": "2026-12-11"
 }
