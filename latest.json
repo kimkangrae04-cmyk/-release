@@ -1,8 +1,8 @@
 {
-  "version": "1.23.0",
-  "file": "files/PhotoDrop-Setup-1.23.0.exe",
-  "sha256": "f31f7544952f3e275e115c7090408e68dbf9187e6deda69d57d529b05aa67ed3",
-  "size": 12514719,
-  "notes": "사진 삭제 (원본은 압축 파일에 남음)",
+  "version": "1.23.1",
+  "file": "files/PhotoDrop-Setup-1.23.1.exe",
+  "sha256": "635cdca3a33ec8568f308033315a9f1d5af555e9ca7e4ff5ad364c98df996530",
+  "size": 12513769,
+  "notes": "이름 칸 한글 뒤섞임 근본 수정",
   "date": "2026-12-11"
 }
