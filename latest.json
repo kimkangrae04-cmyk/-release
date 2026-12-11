@@ -1,8 +1,8 @@
 {
-  "version": "1.23.1",
-  "file": "files/PhotoDrop-Setup-1.23.1.exe",
-  "sha256": "635cdca3a33ec8568f308033315a9f1d5af555e9ca7e4ff5ad364c98df996530",
-  "size": 12513769,
-  "notes": "이름 칸 한글 뒤섞임 근본 수정",
+  "version": "1.24.0",
+  "file": "files/PhotoDrop-Setup-1.24.0.exe",
+  "sha256": "41f09f276e4a5346b8afffcc273785ddef6ebe9176ed9306c6e7e632ece9191d",
+  "size": 12519885,
+  "notes": "위젯에서 매입 내역 보기",
   "date": "2026-12-11"
 }
