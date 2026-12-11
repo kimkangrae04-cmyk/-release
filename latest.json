@@ -1,8 +1,8 @@
 {
-  "version": "1.18.0",
-  "file": "files/PhotoDrop-Setup-1.18.0.exe",
-  "sha256": "6ad3768d6d83060ba9dfe878f30a6c7fc114c52f26be73dc6dfe5b959ea9ebe6",
-  "size": 12508996,
-  "notes": "위젯이 꺼져 있던 동안 올라온 사진도 켜질 때 받기",
+  "version": "1.19.0",
+  "file": "files/PhotoDrop-Setup-1.19.0.exe",
+  "sha256": "15cb6165b9aad04aa41a8f5a895884474bf132637f071bbce0414136c9f4acf5",
+  "size": 12509298,
+  "notes": "카톡 입력창 부품명 후보를 거래 관리자 매입 입력처럼",
   "date": "2026-12-11"
 }
