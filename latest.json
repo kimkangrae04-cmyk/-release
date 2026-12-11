@@ -1,8 +1,8 @@
 {
-  "version": "1.22.0",
-  "file": "files/PhotoDrop-Setup-1.22.0.exe",
-  "sha256": "8dcbce1ed93aaf92cc005b2e7bbfe9a51580cd18e6988debef15f6f2926c1934",
-  "size": 12515563,
-  "notes": "새 거래처를 거래 관리자 거래처 목록에 추가",
+  "version": "1.22.1",
+  "file": "files/PhotoDrop-Setup-1.22.1.exe",
+  "sha256": "5daaad3e12ad6e99bd2f87416576c29a338218acd3ac6c56204bd9c946c4d8dd",
+  "size": 12513584,
+  "notes": "매입 담기 정품 제조사 기본값 '정품'",
   "date": "2026-12-11"
 }
