@@ -1,8 +1,8 @@
 {
-  "version": "1.19.0",
-  "file": "files/PhotoDrop-Setup-1.19.0.exe",
-  "sha256": "15cb6165b9aad04aa41a8f5a895884474bf132637f071bbce0414136c9f4acf5",
-  "size": 12509298,
-  "notes": "카톡 입력창 부품명 후보를 거래 관리자 매입 입력처럼",
+  "version": "1.20.0",
+  "file": "files/PhotoDrop-Setup-1.20.0.exe",
+  "sha256": "dab936ef50b4f9cfc5c4277463d243635d4f62393ca06f6a2ba3556f1153d2f4",
+  "size": 12513232,
+  "notes": "카톡 입력창에 425처럼 이름 속 숫자만 쳐도 후보",
   "date": "2026-12-11"
 }
