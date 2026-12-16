@@ -1,8 +1,8 @@
 {
-  "version": "1.29.0",
-  "file": "files/PhotoDrop-Setup-1.29.0.exe",
-  "sha256": "d45e3ffa6371598c8b3a599dc642e83d0e06e22cf10a50efabd7176abf9332ba",
-  "size": 12544383,
-  "notes": "카톡 도우미 창에 '웹 정보' 추가: AI가 웹에서 품번이 정확히 일치하는 자료로 부품 이름·적용 차종·호환 번호를 찾아 보여 줌 (출처 확인 ✓ 표시, 호환 번호 눌러서 복사)",
+  "version": "1.29.1",
+  "file": "files/PhotoDrop-Setup-1.29.1.exe",
+  "sha256": "0713bd0b639822ac48b5b9329f54af9160e578bf636077b3e67816abb65efc62",
+  "size": 12536525,
+  "notes": "카톡 도우미 창의 웹 정보(AI 웹 검색) 기능을 되돌렸습니다",
   "date": "2026-12-16"
 }
