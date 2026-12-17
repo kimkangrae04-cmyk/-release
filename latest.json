@@ -1,8 +1,8 @@
 {
-  "version": "1.32.0",
-  "file": "files/PhotoDrop-Setup-1.32.0.exe",
-  "sha256": "f10cdedc3a1389c3d046fef7b3143a6dbe8d318f598eb85b9060cda27484e833",
-  "size": 12540627,
-  "notes": "매입 담기 창을 큰 글씨·진한 색으로 새로 꾸몄습니다 (F안). 거래처·제조사 칸에서 Tab을 누르면 미리 보이는 이름으로 채워집니다",
+  "version": "1.33.0",
+  "file": "files/PhotoDrop-Setup-1.33.0.exe",
+  "sha256": "a60f716cd1f1d9d0d6b095a6129c2b36cbb54f0b41fba3dc3d49f9ed8baf71b6",
+  "size": 12543870,
+  "notes": "매입 담기 창: 제품명·품번 일부만 쳐도 거래 관리자처럼 후보 부품이 보이고, 고르면 품번·제조사·제품명·정품 번호·단가가 채워집니다",
   "date": "2026-12-17"
 }
