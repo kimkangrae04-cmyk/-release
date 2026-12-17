@@ -1,8 +1,8 @@
 {
-  "version": "1.29.1",
-  "file": "files/PhotoDrop-Setup-1.29.1.exe",
-  "sha256": "0713bd0b639822ac48b5b9329f54af9160e578bf636077b3e67816abb65efc62",
-  "size": 12536525,
-  "notes": "카톡 도우미 창의 웹 정보(AI 웹 검색) 기능을 되돌렸습니다",
-  "date": "2026-12-16"
+  "version": "1.30.0",
+  "file": "files/PhotoDrop-Setup-1.30.0.exe",
+  "sha256": "c8fa381e721c9d1ea9f411e902f431b83e4e99041470359a2323b972371b1b02",
+  "size": 12539821,
+  "notes": "명세표 거래일자를 언제든 고칠 수 있게: [거래처·거래일자] → 날짜 바꾸고 [날짜만 저장]",
+  "date": "2026-12-17"
 }
