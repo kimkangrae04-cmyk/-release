@@ -1,8 +1,8 @@
 {
-  "version": "1.33.0",
-  "file": "files/PhotoDrop-Setup-1.33.0.exe",
-  "sha256": "a60f716cd1f1d9d0d6b095a6129c2b36cbb54f0b41fba3dc3d49f9ed8baf71b6",
-  "size": 12543870,
-  "notes": "매입 담기 창: 제품명·품번 일부만 쳐도 거래 관리자처럼 후보 부품이 보이고, 고르면 품번·제조사·제품명·정품 번호·단가가 채워집니다",
-  "date": "2026-12-17"
+  "version": "1.34.0",
+  "file": "files/PhotoDrop-Setup-1.34.0.exe",
+  "sha256": "3aab39c1e52eaf2d3d4e491a8efc58f0473a5ebaf562a83b265951fa91a0ebae",
+  "size": 12544571,
+  "notes": "번호판 사진을 휴대폰에서 찍으면 PC가 읽어 휴대폰으로 알려 줌(못 읽으면 바로 직접 입력), 차량 화면에 모델·유로·마력 표시, 차량 검색에 모델·유로·마력 포함",
+  "date": "2026-12-18"
 }
