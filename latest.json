@@ -1,8 +1,8 @@
 {
-  "version": "1.38.0",
-  "file": "files/PhotoDrop-Setup-1.38.0.exe",
-  "sha256": "d0bb2f3cc2d81397b99af8f52454fd008aa0e33bb32ae3c739471059b6839564",
-  "size": 12560020,
-  "notes": "발주 목록 창을 위젯 모양으로: 제목 표시줄 없이 둥근 모서리·그림자, 흰색·파란색 디자인, 위쪽을 끌어 옮기기, 가장자리로 크기 조절",
+  "version": "1.38.1",
+  "file": "files/PhotoDrop-Setup-1.38.1.exe",
+  "sha256": "16b50bab77792dc4e2b02d7393b3ea7a935cd119553bc0a5fc2d444c3789ba15",
+  "size": 12560542,
+  "notes": "발주 목록 창 가장자리의 흐린 흰 테두리를 없앰",
   "date": "2026-12-18"
 }
