@@ -1,8 +1,8 @@
 {
-  "version": "1.38.1",
-  "file": "files/PhotoDrop-Setup-1.38.1.exe",
-  "sha256": "16b50bab77792dc4e2b02d7393b3ea7a935cd119553bc0a5fc2d444c3789ba15",
-  "size": 12560542,
-  "notes": "발주 목록 창 가장자리의 흐린 흰 테두리를 없앰",
-  "date": "2026-12-18"
+  "version": "1.38.2",
+  "file": "files/PhotoDrop-Setup-1.38.2.exe",
+  "sha256": "47c3c65a51c0f38d5b75c67a2a1933331ee6cad935a6378d73ef93a46183baea",
+  "size": 12561288,
+  "notes": "매입 담기: 더 싸게 들여온 기록·더 싸게 부른 단가 제시 알림을 거래 관리자와 같은 기준으로 맞춤 (거래처 최대 4곳, 역대 최저 표시)",
+  "date": "2026-12-19"
 }
