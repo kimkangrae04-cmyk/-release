@@ -1,8 +1,8 @@
 {
-  "version": "1.38.2",
-  "file": "files/PhotoDrop-Setup-1.38.2.exe",
-  "sha256": "47c3c65a51c0f38d5b75c67a2a1933331ee6cad935a6378d73ef93a46183baea",
-  "size": 12561288,
-  "notes": "매입 담기: 더 싸게 들여온 기록·더 싸게 부른 단가 제시 알림을 거래 관리자와 같은 기준으로 맞춤 (거래처 최대 4곳, 역대 최저 표시)",
-  "date": "2026-12-19"
+  "version": "1.38.3",
+  "file": "files/PhotoDrop-Setup-1.38.3.exe",
+  "sha256": "4d25a39c3bdaa078585984c71fd127c323c5f3ea54ab550e024dbdd4a1f5db30",
+  "size": 12559228,
+  "notes": "사이트 부담 줄이기: 거래 관리자 부품은 바뀐 것만 사이트에 올림",
+  "date": "2026-12-21"
 }
