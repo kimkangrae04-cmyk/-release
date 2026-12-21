@@ -1,8 +1,8 @@
 {
-  "version": "1.39.1",
-  "file": "files/PhotoDrop-Setup-1.39.1.exe",
-  "sha256": "ebaf428e9c99378a1d25d11a5bbd6dc80678e079dd623f2c252ceb3e84e55a4d",
-  "size": 12561612,
-  "notes": "거래 관리자 → 사이트 올리기는 PC 한 대만. 다른 PC에서는 '동기화 실패' 알림 대신 읽기만 하고, 필요하면 메뉴에서 넘겨받기",
+  "version": "1.40.0",
+  "file": "files/PhotoDrop-Setup-1.40.0.exe",
+  "sha256": "ef37bfa16afb79300df5213fd72f36e740ab10b5b4ebb0d60f11c0d0e6a7c7a2",
+  "size": 12561686,
+  "notes": "거래 관리자 지점 PC에서도 가격 카드·매입 후보·부품 검색·발주 목록·빠른 매입 (거래 관리자 업데이트 필요)",
   "date": "2026-12-21"
 }
