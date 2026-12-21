@@ -1,8 +1,8 @@
 {
-  "version": "1.40.0",
-  "file": "files/PhotoDrop-Setup-1.40.0.exe",
-  "sha256": "ef37bfa16afb79300df5213fd72f36e740ab10b5b4ebb0d60f11c0d0e6a7c7a2",
-  "size": 12561686,
-  "notes": "거래 관리자 지점 PC에서도 가격 카드·매입 후보·부품 검색·발주 목록·빠른 매입 (거래 관리자 업데이트 필요)",
+  "version": "1.40.1",
+  "file": "files/PhotoDrop-Setup-1.40.1.exe",
+  "sha256": "eb6c88ff0b9f3b2cd5c1f540e883748d1ec3f47785bf1cc6ca3777347405c248",
+  "size": 12563220,
+  "notes": "메뉴 '카톡 매입 도우미 점검': 카톡 매입 도우미 카드가 안 뜰 때 원인을 알려 줌",
   "date": "2026-12-21"
 }
