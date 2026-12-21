@@ -1,8 +1,8 @@
 {
-  "version": "1.40.1",
-  "file": "files/PhotoDrop-Setup-1.40.1.exe",
-  "sha256": "eb6c88ff0b9f3b2cd5c1f540e883748d1ec3f47785bf1cc6ca3777347405c248",
-  "size": 12563220,
-  "notes": "메뉴 '카톡 매입 도우미 점검': 카톡 매입 도우미 카드가 안 뜰 때 원인을 알려 줌",
+  "version": "1.40.2",
+  "file": "files/PhotoDrop-Setup-1.40.2.exe",
+  "sha256": "b7124da6fa0179305b630bce4f349d0ef029d1b5234360a84eea124ef4c92370",
+  "size": 12563210,
+  "notes": "명세표: 오토만코리아 같은 거래처를 '우리 회사'로 잘못 기억해 못 읽던 문제 수정 (켤 때 자동으로 바로잡음)",
   "date": "2026-12-21"
 }
