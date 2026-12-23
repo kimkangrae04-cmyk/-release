@@ -1,8 +1,8 @@
 {
-  "version": "1.44.0",
-  "file": "files/PhotoDrop-Setup-1.44.0.exe",
-  "sha256": "223262e597bcb81ba7c95b5e55ca48df58133035dee740adeeba2cfae3389466",
-  "size": 12585921,
-  "notes": "발주 목록 창을 새 화면(WPF)으로: 진짜 둥근 모서리·그림자, 부드러운 애니메이션, 또렷한 확대",
+  "version": "1.44.1",
+  "file": "files/PhotoDrop-Setup-1.44.1.exe",
+  "sha256": "40b58af91c5a4980b874fcd9ca12de2583a088dea15711c925c50b2022583566",
+  "size": 12583664,
+  "notes": "메인 창에서 '업데이트 확인'이 가려져 창을 늘려야 보이던 문제 수정",
   "date": "2026-12-23"
 }
