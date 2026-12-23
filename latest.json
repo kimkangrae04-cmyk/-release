@@ -1,8 +1,8 @@
 {
-  "version": "1.54.0",
-  "file": "files/PhotoDrop-Setup-1.54.0.exe",
-  "sha256": "c53be1a55ccd90b5712331dd8c8bfcd67a941225a14ccaa3e6240c2e8e0c2cdc",
-  "size": 12632141,
-  "notes": "휴대폰 Wi-Fi 전송 화면을 검정·파랑으로 바꾸고, 앨범 사진은 종류(명세표·번호판·일반)를 골라 보냅니다",
+  "version": "1.55.0",
+  "file": "files/PhotoDrop-Setup-1.55.0.exe",
+  "sha256": "85800bb75771cfe9874a2a461b6d8a9fe271c1afe52926b0693fc66e78756d90",
+  "size": 12633444,
+  "notes": "부품 검색: 호환으로 연결한 부품의 번호로도 찾습니다('호환' 표시). 닉네임은 띄어쓰기가 달라도 찾습니다",
   "date": "2026-12-23"
 }
