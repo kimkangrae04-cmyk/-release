@@ -1,8 +1,8 @@
 {
-  "version": "1.53.0",
-  "file": "files/PhotoDrop-Setup-1.53.0.exe",
-  "sha256": "9c68a8626228b73de085978212507adcc8f36c5d14d1625f2ba7de3c513e6127",
-  "size": 12633574,
-  "notes": "부품 검색에 부품 사진이 함께 나옵니다. 거래 관리자에 붙인 사진과 휴대폰에서 품번을 붙여 올린 사진이 모두 보이고, 누르면 크게 볼 수 있습니다.",
+  "version": "1.54.0",
+  "file": "files/PhotoDrop-Setup-1.54.0.exe",
+  "sha256": "c53be1a55ccd90b5712331dd8c8bfcd67a941225a14ccaa3e6240c2e8e0c2cdc",
+  "size": 12632141,
+  "notes": "휴대폰 Wi-Fi 전송 화면을 검정·파랑으로 바꾸고, 앨범 사진은 종류(명세표·번호판·일반)를 골라 보냅니다",
   "date": "2026-12-23"
 }
