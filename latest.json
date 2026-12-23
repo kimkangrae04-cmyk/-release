@@ -1,8 +1,8 @@
 {
-  "version": "1.46.0",
-  "file": "files/PhotoDrop-Setup-1.46.0.exe",
-  "sha256": "e49f3f818dcec84e72f2f35fdbe752dad852d98a84028c49ae5e7e38e998e252",
-  "size": 12596691,
-  "notes": "메인 창을 흰색·파란색으로, 사진 라이브러리 새 디자인(큰 사진 칸, 검색, 차량·앨범·명세표)",
+  "version": "1.47.0",
+  "file": "files/PhotoDrop-Setup-1.47.0.exe",
+  "sha256": "6ffc4da74f15c9f8326c79ec00c8448686b8ea27abd2c74f0b1abf1190d5c230",
+  "size": 12603212,
+  "notes": "메인 창 새 배치: 열면 확인할 것·오늘 발주·최근 사진이 한 화면에 보입니다. 가끔 쓰는 기능은 '설정'에 모았고, 차량 정보(모델·유로·마력)도 PC에서 넣을 수 있습니다.",
   "date": "2026-12-23"
 }
