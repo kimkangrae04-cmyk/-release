@@ -1,8 +1,8 @@
 {
-  "version": "1.49.0",
-  "file": "files/PhotoDrop-Setup-1.49.0.exe",
-  "sha256": "fad3cd73b4a243cf7c9c3998404f60c2246ff053ec4c003268b3fd6ed786c429",
-  "size": 12620383,
-  "notes": "카톡에 품번을 치면 뜨는 가격 카드를 새 모양으로 바꿨습니다. 글씨가 크고, 가장 싸게 산 값·위험 품목이 한눈에 보입니다.",
+  "version": "1.50.0",
+  "file": "files/PhotoDrop-Setup-1.50.0.exe",
+  "sha256": "6ea1b3de80262e8cb0a7c818772dbe8a79878c63b3b4bc0e0e2666515ac65194",
+  "size": 12625233,
+  "notes": "매입 내역과 사용자 계정 화면을 새 모양으로 바꿨습니다. 거래처 고르기 창은 Esc로도 닫힙니다.",
   "date": "2026-12-23"
 }
