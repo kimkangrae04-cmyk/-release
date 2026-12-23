@@ -1,8 +1,8 @@
 {
-  "version": "1.43.0",
-  "file": "files/PhotoDrop-Setup-1.43.0.exe",
-  "sha256": "53e4791c3f801e26f37bf948d504fbec26eeb79ea6c35e445d9fee51ca78b2d9",
-  "size": 12568972,
-  "notes": "매입 담기: 더 싸게 들여온 기록·제시가를 빨간 표로 크게 보여 주고, '위 내용을 확인했습니다'를 체크해야 추가할 수 있음",
-  "date": "2026-12-22"
+  "version": "1.44.0",
+  "file": "files/PhotoDrop-Setup-1.44.0.exe",
+  "sha256": "223262e597bcb81ba7c95b5e55ca48df58133035dee740adeeba2cfae3389466",
+  "size": 12585921,
+  "notes": "발주 목록 창을 새 화면(WPF)으로: 진짜 둥근 모서리·그림자, 부드러운 애니메이션, 또렷한 확대",
+  "date": "2026-12-23"
 }
