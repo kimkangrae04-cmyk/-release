@@ -1,8 +1,8 @@
 {
-  "version": "1.44.1",
-  "file": "files/PhotoDrop-Setup-1.44.1.exe",
-  "sha256": "40b58af91c5a4980b874fcd9ca12de2583a088dea15711c925c50b2022583566",
-  "size": 12583664,
-  "notes": "메인 창에서 '업데이트 확인'이 가려져 창을 늘려야 보이던 문제 수정",
+  "version": "1.45.0",
+  "file": "files/PhotoDrop-Setup-1.45.0.exe",
+  "sha256": "23ef79adad5c486ca8c2893f1d33a92a570b1597aa5d9a38441d7bde9be2b30a",
+  "size": 12589344,
+  "notes": "메인 창 새 디자인: 왼쪽 메뉴·홈 화면·어두운 제목 표시줄. '업데이트 확인'은 늘 아래에 보임",
   "date": "2026-12-23"
 }
