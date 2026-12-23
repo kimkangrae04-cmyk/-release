@@ -1,8 +1,8 @@
 {
-  "version": "1.45.0",
-  "file": "files/PhotoDrop-Setup-1.45.0.exe",
-  "sha256": "23ef79adad5c486ca8c2893f1d33a92a570b1597aa5d9a38441d7bde9be2b30a",
-  "size": 12589344,
-  "notes": "메인 창 새 디자인: 왼쪽 메뉴·홈 화면·어두운 제목 표시줄. '업데이트 확인'은 늘 아래에 보임",
+  "version": "1.46.0",
+  "file": "files/PhotoDrop-Setup-1.46.0.exe",
+  "sha256": "e49f3f818dcec84e72f2f35fdbe752dad852d98a84028c49ae5e7e38e998e252",
+  "size": 12596691,
+  "notes": "메인 창을 흰색·파란색으로, 사진 라이브러리 새 디자인(큰 사진 칸, 검색, 차량·앨범·명세표)",
   "date": "2026-12-23"
 }
