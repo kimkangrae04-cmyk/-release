@@ -1,8 +1,8 @@
 {
-  "version": "1.48.0",
-  "file": "files/PhotoDrop-Setup-1.48.0.exe",
-  "sha256": "9d095f5818b5c78b1c2a7bd9eaf91adbd36100ee0a906a3c7c6af5d40a7cdb23",
-  "size": 12615576,
-  "notes": "매입 담기 창을 새 모양으로 바꿨습니다. 글씨와 칸이 더 크고, 더 싸게 산 기록이 있으면 오른쪽에 빨간 칸이 펼쳐져 체크해야 넣을 수 있습니다.",
+  "version": "1.49.0",
+  "file": "files/PhotoDrop-Setup-1.49.0.exe",
+  "sha256": "fad3cd73b4a243cf7c9c3998404f60c2246ff053ec4c003268b3fd6ed786c429",
+  "size": 12620383,
+  "notes": "카톡에 품번을 치면 뜨는 가격 카드를 새 모양으로 바꿨습니다. 글씨가 크고, 가장 싸게 산 값·위험 품목이 한눈에 보입니다.",
   "date": "2026-12-23"
 }
