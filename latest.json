@@ -1,8 +1,8 @@
 {
-  "version": "1.57.0",
-  "file": "files/PhotoDrop-Setup-1.57.0.exe",
-  "sha256": "150db1902e05a5f9c535a9d82a3652982731a2f7f6095262deeac4c27b384132",
-  "size": 12634742,
-  "notes": "휴대폰에서 찍은 부품 사진을 거래 관리자의 그 부품에도 자동으로 등록합니다 (거래 관리자도 업데이트해야 합니다)",
+  "version": "1.58.0",
+  "file": "files/PhotoDrop-Setup-1.58.0.exe",
+  "sha256": "162d72a40d4bfe6b009ee46435f41928cb057c7afc59d2d3dffaed8a71cef0e4",
+  "size": 12634273,
+  "notes": "오늘 발주에 품목마다 매입가 표시. 부품 검색 목록에 치수 표시, 85x150x20 처럼 붙여 써도 찾기",
   "date": "2026-12-24"
 }
