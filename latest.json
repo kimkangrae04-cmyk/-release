@@ -1,8 +1,8 @@
 {
-  "version": "1.59.0",
-  "file": "files/PhotoDrop-Setup-1.59.0.exe",
-  "sha256": "6c1afbf1aff3b868eb7adfb73e691fb31ef83c52241d989d04897e1b6a9d7a03",
-  "size": 12637341,
-  "notes": "매입 내역에서 거래처를 바꾸면 거래 관리자에도 반영됩니다 (거래 관리자도 업데이트해야 합니다)",
+  "version": "1.60.0",
+  "file": "files/PhotoDrop-Setup-1.60.0.exe",
+  "sha256": "865001f299c9e7c6c1d7e47d740d26158633c03f308c10a5a55ca5b8dce4f840",
+  "size": 12638998,
+  "notes": "명세표 거래처·번호판을 정한 것과 '확인할 것'에서 치운 것이 모든 PC에 똑같이 반영됩니다",
   "date": "2026-12-24"
 }
