@@ -1,8 +1,8 @@
 {
-  "version": "1.58.0",
-  "file": "files/PhotoDrop-Setup-1.58.0.exe",
-  "sha256": "162d72a40d4bfe6b009ee46435f41928cb057c7afc59d2d3dffaed8a71cef0e4",
-  "size": 12634273,
-  "notes": "오늘 발주에 품목마다 매입가 표시. 부품 검색 목록에 치수 표시, 85x150x20 처럼 붙여 써도 찾기",
+  "version": "1.59.0",
+  "file": "files/PhotoDrop-Setup-1.59.0.exe",
+  "sha256": "6c1afbf1aff3b868eb7adfb73e691fb31ef83c52241d989d04897e1b6a9d7a03",
+  "size": 12637341,
+  "notes": "매입 내역에서 거래처를 바꾸면 거래 관리자에도 반영됩니다 (거래 관리자도 업데이트해야 합니다)",
   "date": "2026-12-24"
 }
