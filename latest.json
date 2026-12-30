@@ -1,8 +1,8 @@
 {
-  "version": "1.69.0",
-  "file": "files/PhotoDrop-Setup-1.69.0.exe",
-  "sha256": "add68e3a70e1a3febc480344785e0563cb71f83b634b41e7c2dcf720b66f42a5",
-  "size": 12735335,
-  "notes": "정비소 차량과 예약 부품을 화이트보드에서 관리 (상태·경과 시간·사진·출고 기록)",
+  "version": "1.70.0",
+  "file": "files/PhotoDrop-Setup-1.70.0.exe",
+  "sha256": "cdd26aaf2f58a0768b0afc90b8e18ea4fbf1a62630e3fdd6116072ec2117e791",
+  "size": 12741194,
+  "notes": "화이트보드 반품 부품 칸 (거래 관리자 매입에서 고르기, 반품 내역·엑셀 자동 적기)",
   "date": "2026-12-30"
 }
