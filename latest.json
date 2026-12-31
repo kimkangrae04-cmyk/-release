@@ -1,8 +1,8 @@
 {
-  "version": "1.77.0",
-  "file": "files/PhotoDrop-Setup-1.77.0.exe",
-  "sha256": "cdca5a582ed9293a0b8a445d33db39ad94e9fa7d96115352fb676a4dea092408",
-  "size": 12749851,
-  "notes": "매입 담기 창이 애니메이션 없이 바로 뜹니다",
+  "version": "1.78.0",
+  "file": "files/PhotoDrop-Setup-1.78.0.exe",
+  "sha256": "1e3fa8d92c82b7d9213d66db2d2ed8aa3b677d17d849144fe54b0aa51099b347",
+  "size": 12751502,
+  "notes": "카톡 대화 부품명: 새 말이 오면 기다리지 않고 바로 다시 읽습니다",
   "date": "2026-12-31"
 }
