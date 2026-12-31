@@ -1,8 +1,8 @@
 {
-  "version": "1.70.0",
-  "file": "files/PhotoDrop-Setup-1.70.0.exe",
-  "sha256": "cdd26aaf2f58a0768b0afc90b8e18ea4fbf1a62630e3fdd6116072ec2117e791",
-  "size": 12741194,
-  "notes": "화이트보드 반품 부품 칸 (거래 관리자 매입에서 고르기, 반품 내역·엑셀 자동 적기)",
-  "date": "2026-12-30"
+  "version": "1.71.0",
+  "file": "files/PhotoDrop-Setup-1.71.0.exe",
+  "sha256": "c324730d918acd1f9b53e0c166855c91cd554a846e14e7e3df5f7efcc391b813",
+  "size": 12750528,
+  "notes": "카톡 대화 속 품번·부품명을 읽어 말풍선 오른쪽 위에 거래 관리자 부품명 표시",
+  "date": "2026-12-31"
 }
