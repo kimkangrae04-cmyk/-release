@@ -1,8 +1,8 @@
 {
-  "version": "1.71.0",
-  "file": "files/PhotoDrop-Setup-1.71.0.exe",
-  "sha256": "c324730d918acd1f9b53e0c166855c91cd554a846e14e7e3df5f7efcc391b813",
-  "size": 12750528,
-  "notes": "카톡 대화 속 품번·부품명을 읽어 말풍선 오른쪽 위에 거래 관리자 부품명 표시",
+  "version": "1.72.0",
+  "file": "files/PhotoDrop-Setup-1.72.0.exe",
+  "sha256": "c2692e41bbb06525ee82125a133e1d6028233e06695d1baef0794b02b20149d6",
+  "size": 12751662,
+  "notes": "카톡 부품명을 밑줄과 선으로 품번에 잇기, 여럿이면 짝마다 다른 색",
   "date": "2026-12-31"
 }
