@@ -1,8 +1,8 @@
 {
-  "version": "1.74.0",
-  "file": "files/PhotoDrop-Setup-1.74.0.exe",
-  "sha256": "7560ff38620b5f9d641621a699d34b67d1418ef175bcd3e4d7b66cc472d81de1",
-  "size": 12748764,
-  "notes": "화이트보드: 바탕화면 그림과 아이콘이 진짜로 비치고, 마우스로 끌어서 옮길 수 있습니다",
+  "version": "1.75.0",
+  "file": "files/PhotoDrop-Setup-1.75.0.exe",
+  "sha256": "55aef136990de5390ed529ed35b3758b2740a511ac749df2f990984c157f642e",
+  "size": 12748085,
+  "notes": "카톡 부품명이 대화방 창 밖으로 나가지 않습니다",
   "date": "2026-12-31"
 }
