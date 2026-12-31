@@ -1,8 +1,8 @@
 {
-  "version": "1.75.0",
-  "file": "files/PhotoDrop-Setup-1.75.0.exe",
-  "sha256": "55aef136990de5390ed529ed35b3758b2740a511ac749df2f990984c157f642e",
-  "size": 12748085,
-  "notes": "카톡 부품명이 대화방 창 밖으로 나가지 않습니다",
+  "version": "1.76.0",
+  "file": "files/PhotoDrop-Setup-1.76.0.exe",
+  "sha256": "198ab16d0c5a54ff78a6a6379a151611f3f1871982edfd98240079872e4a51d7",
+  "size": 12749330,
+  "notes": "카톡 부품명: 진한 바탕에 흰 글자, 글자 크기 고르기, 늘 대화방 안에",
   "date": "2026-12-31"
 }
