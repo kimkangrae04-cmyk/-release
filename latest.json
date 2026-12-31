@@ -1,8 +1,8 @@
 {
-  "version": "1.76.0",
-  "file": "files/PhotoDrop-Setup-1.76.0.exe",
-  "sha256": "198ab16d0c5a54ff78a6a6379a151611f3f1871982edfd98240079872e4a51d7",
-  "size": 12749330,
-  "notes": "카톡 부품명: 진한 바탕에 흰 글자, 글자 크기 고르기, 늘 대화방 안에",
+  "version": "1.77.0",
+  "file": "files/PhotoDrop-Setup-1.77.0.exe",
+  "sha256": "cdca5a582ed9293a0b8a445d33db39ad94e9fa7d96115352fb676a4dea092408",
+  "size": 12749851,
+  "notes": "매입 담기 창이 애니메이션 없이 바로 뜹니다",
   "date": "2026-12-31"
 }
