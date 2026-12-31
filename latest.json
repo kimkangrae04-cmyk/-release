@@ -1,8 +1,8 @@
 {
-  "version": "1.72.0",
-  "file": "files/PhotoDrop-Setup-1.72.0.exe",
-  "sha256": "c2692e41bbb06525ee82125a133e1d6028233e06695d1baef0794b02b20149d6",
-  "size": 12751662,
-  "notes": "카톡 부품명을 밑줄과 선으로 품번에 잇기, 여럿이면 짝마다 다른 색",
+  "version": "1.73.0",
+  "file": "files/PhotoDrop-Setup-1.73.0.exe",
+  "sha256": "20efc5e31ebc4d23a661f822b3320f4d63c0b5bee5cdf716d5063815ad2d4c42",
+  "size": 12753219,
+  "notes": "카톡 부품명을 상자·선 없이 글자만, 품번이 보일 때만 표시",
   "date": "2026-12-31"
 }
